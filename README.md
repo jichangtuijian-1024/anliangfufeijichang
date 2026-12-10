@@ -175,9 +175,9 @@
 
 最新地址:
 
-[flybit官网](https://www.fastfastfast.best/register?code=IEXOJC66)
+[flybit官网](https://888.fastfastfast.buzz/register?code=IEXOJC66)
 
-[flybit官网备用地址1](https://666.fastfastfast.buzz/register?code=IEXOJC66)
+[flybit官网备用地址1](https://best.bestbestbestbest.best/register?code=IEXOJC66)
 
 [flybit官网备用地址2](https://goflybit.com/#/register?code=IEXOJC66)
 
@@ -216,7 +216,7 @@
 | ---- | ------ | ------- | ------- | ------- |
 | 价格 | ￥15  | ￥22  | ￥28    | ￥52  |
 
-[点击访问flybit](https://www.fastfastfast.best/register?code=hPcvpAwE)
+[点击访问flybit](https://888.fastfastfast.buzz/register?code=IEXOJC66)
 
 
 ## 六、夜煞云
